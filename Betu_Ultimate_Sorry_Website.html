@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160b25">
+<title>Ek Chhoti Si Baat, Betu ❤️</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;min-height:100vh;overflow-x:hidden;color:#fff4fa;
+ font-family:Georgia,'Noto Serif Devanagari',serif;text-align:center;
+ background:radial-gradient(ellipse at 50% 0%,#74345f 0%,#32183f 43%,#100b20 100%);
+}
+button{font:inherit;cursor:pointer}
+#sky{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.star{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;box-shadow:0 0 8px #fff;animation:twinkle 2s infinite alternate}
+@keyframes twinkle{to{opacity:.18;transform:scale(.5)}}
+.page{position:relative;z-index:1;width:min(760px,100%);margin:auto;padding:18px 17px 55px}
+.screen{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:30px 8px;gap:17px}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#ffd1e8}
+h1{font-size:clamp(43px,11vw,76px);line-height:1.02;margin:4px 0;color:#ffe4f1;text-shadow:0 0 12px #ff76b6,0 0 42px #ed3e99}
+h2{font-size:clamp(25px,6vw,35px);color:#ffd1e7;margin:0 0 14px}
+p{font-size:18px;line-height:1.85;margin:12px 0;color:#ffedf5}
+.hero-bear{font-size:clamp(105px,29vw,165px);filter:drop-shadow(0 0 24px #ff77b8);animation:bearDance 2.3s ease-in-out infinite}
+@keyframes bearDance{0%,100%{transform:translateY(0) rotate(-5deg)}25%{transform:translateY(-12px) rotate(4deg)}50%{transform:translateY(-3px) rotate(-2deg)}75%{transform:translateY(-15px) rotate(5deg)}}
+.heart{font-size:36px;animation:heartbeat 1.15s infinite}
+@keyframes heartbeat{0%,100%{transform:scale(1)}15%{transform:scale(1.22)}30%{transform:scale(1)}45%{transform:scale(1.16)}}
+.btn{
+ border:1px solid #ffd0e4;border-radius:999px;padding:15px 25px;margin:7px 4px;
+ color:white;background:linear-gradient(100deg,#f34b91,#a75cda);
+ box-shadow:0 0 24px #f34b9177, inset 0 1px 0 #ffffff55;
+ transition:transform .2s,box-shadow .2s
+}
+.btn:active{transform:scale(.96)}
+.btn:hover{box-shadow:0 0 34px #ff7eb7}
+#inside{display:none;animation:fadeIn 1.2s ease}
+@keyframes fadeIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.card{
+ margin:24px 0;padding:29px 22px;border-radius:27px;
+ background:linear-gradient(145deg,#ffffff1b,#ff78b416);
+ border:1px solid #ffc5e166;box-shadow:0 14px 42px #0005;
+ backdrop-filter:blur(9px)
+}
+.bear{font-size:57px;display:inline-block;animation:bob 2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px) rotate(5deg)}}
+.ribbon{display:inline-block;padding:8px 16px;border:1px solid #ffc5df88;border-radius:99px;color:#ffd9e9;font:12px Arial,sans-serif;letter-spacing:2px}
+.marquee{overflow:hidden;white-space:nowrap;border-block:1px solid #ffb7d566;padding:14px 0;margin:22px 0;color:#ffd5e9;font:14px Arial,sans-serif;letter-spacing:1px}
+.marquee span{display:inline-block;padding-left:100%;animation:scroll 17s linear infinite}
+@keyframes scroll{to{transform:translateX(-100%)}}
+.typebox{min-height:105px;font-size:19px;line-height:1.95;color:#ffe7f2}
+.cursor{display:inline-block;width:2px;height:1.1em;background:#ffacd0;margin-left:3px;vertical-align:middle;animation:blink .7s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.hidden{display:none;margin-top:19px;font-size:18px;line-height:1.95;color:#ffe5f1}
+.signature{color:#ffc7e1;font-size:20px;line-height:1.8}
+.float{position:fixed;bottom:-55px;z-index:3;pointer-events:none;animation:rise linear forwards}
+@keyframes rise{to{transform:translateY(-115vh) rotate(360deg);opacity:0}}
+footer{padding:30px 0;color:#ffd3e8;line-height:2}
+.small{font:11px Arial,sans-serif;letter-spacing:2px;color:#eabbd7}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="sky"></div>
+<main class="page">
+<section id="cover" class="screen">
+ <div class="eyebrow">A little surprise made with care</div>
+ <div class="hero-bear">🧸</div>
+ <div class="heart">💗</div>
+ <h1>Betu...</h1>
+ <p>Ek baat hai jo dil se kehni hai.<br>Sirf tumhare liye. 🌷</p>
+ <button class="btn" onclick="openSurprise()">✨ Tap To Open ✨</button>
+ <div class="ribbon">A SMALL WORLD FULL OF HEARTS</div>
+ <div style="font-size:30px;animation:bob 1.7s infinite">🌹 💕 🌹</div>
+</section>
+
+<div id="inside">
+ <div class="marquee"><span>BETU ❤️ · EK DIL SE NIKLI BAAT · I'M SORRY 🌷 · YOU ARE SPECIAL 💗 · BETU ❤️ · EK DIL SE NIKLI BAAT ·</span></div>
+
+ <section class="card">
+  <div class="bear">🧸</div>
+  <div class="ribbon">JUST FOR YOU</div>
+  <h2>My Dear Betu ❤️</h2>
+  <div class="typebox" id="intro"></div>
+ </section>
+
+ <section class="card">
+  <div class="bear">💌</div>
+  <h2>Ek Letter Tumhare Naam</h2>
+  <p>Is chhote se letter ko kholo...</p>
+  <button class="btn" onclick="showLetter()">Open My Heart 💌</button>
+  <div class="hidden" id="letter"></div>
+ </section>
+
+ <section class="card">
+  <div class="bear">🌹🧸🌹</div>
+  <h2>Ek Chhota Sa Promise</h2>
+  <p>Main tumhari baat ko dhyaan se sununga, tumhari feelings ki kadar karunga, aur apni galti ko sirf words se nahi, apne behaviour se bhi sudharne ki koshish karunga.</p>
+  <div class="signature">Because you truly matter, Betu. 💗</div>
+ </section>
+
+ <section class="card">
+  <div class="bear">🎁</div>
+  <h2>One Last Little Surprise</h2>
+  <p>Button dabao aur apna special message dekho.</p>
+  <button class="btn" onclick="showFinal()">Unlock Your Surprise ✨</button>
+  <div class="hidden" id="final">
+   🌸 BETU 🌸<br><br>
+   Tumhari smile bahut special hai.<br>
+   Tumhari khushi important hai.<br>
+   Aur tum mere liye ek bahut pyari insaan ho. ❤️<br><br>
+   <span class="signature">I'm truly sorry. ❤️</span>
+  </div>
+ </section>
+
+ <section class="card">
+  <div class="heart">❤️</div>
+  <h2>Can We Talk?</h2>
+  <p>Main dil se sorry kehna chahta hoon. Agar tum chaho, toh main tumhari baat sunne ke liye yahin hoon.</p>
+  <button class="btn" onclick="reply('Thank you, Betu. Main tumhari baat dhyaan se sununga. ❤️')">Let's Talk 💗</button>
+  <div class="hidden" id="reply"></div>
+ </section>
+
+ <footer>
+  <div class="bear">🧸</div>
+  <h2>For Betu, With Care 🌷</h2>
+  <p class="signature">A sincere sorry, from the heart. ❤️</p>
+  <div class="small">MADE JUST FOR BETU</div>
+ </footer>
+</div>
+</main>
+<script>
+function typeText(el,text,speed=30){
+ el.textContent='';let i=0;
+ const cursor=document.createElement('span');cursor.className='cursor';el.appendChild(cursor);
+ const timer=setInterval(()=>{
+  cursor.insertAdjacentText('beforebegin',text.charAt(i++));
+  if(i>=text.length){clearInterval(timer);cursor.remove()}
+ },speed);
+}
+function openSurprise(){
+ document.getElementById('cover').style.display='none';
+ document.getElementById('inside').style.display='block';
+ window.scrollTo({top:0,behavior:'smooth'});
+ typeText(document.getElementById('intro'),
+ "Agar meri kisi baat ya harkat se tumhara dil dukha hai, toh mujhe sach mein bahut afsos hai. Main tumhe hurt nahi karna chahta tha. Tumhari feelings mere liye important hain, aur main chahta hoon ki tum hamesha khush raho. ❤️",29);
+}
+function showLetter(){
+ const el=document.getElementById('letter');
+ if(el.dataset.open)return;
+ el.dataset.open='1';el.style.display='block';
+ typeText(el,
+ "Dear Betu,\\n\\nKabhi kabhi mujhse galti ho jaati hai, lekin mera irada tumhe udaas karna kabhi nahi tha. Agar meri kisi baat se tumhe bura laga, toh main dil se sorry kehta hoon.\\n\\nTumhari jagah meri zindagi mein bahut special hai. Main tumhari baat samajhna chahta hoon, tumhe respect dena chahta hoon, aur apni galti ko sudharna chahta hoon.\\n\\nBas itna kehna tha: tum mere liye bahut important ho, Betu. ❤️🌷",24);
+}
+function showFinal(){document.getElementById('final').style.display='block'}
+function reply(msg){const el=document.getElementById('reply');el.textContent=msg;el.style.display='block'}
+for(let i=0;i<55;i++){
+ const s=document.createElement('i');s.className='star';
+ s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';
+ s.style.animationDelay=Math.random()*3+'s';document.getElementById('sky').appendChild(s);
+}
+function floatOne(){
+ const e=document.createElement('div');e.className='float';
+ e.textContent=['💗','💕','❤️','🌹','✨','🧸','🌸'][Math.floor(Math.random()*7)];
+ e.style.left=Math.random()*100+'vw';e.style.fontSize=(19+Math.random()*24)+'px';
+ e.style.animationDuration=(6+Math.random()*6)+'s';document.body.appendChild(e);
+ setTimeout(()=>e.remove(),12500);
+}
+setInterval(floatOne,450);
+</script>
+</body>
+</html>
