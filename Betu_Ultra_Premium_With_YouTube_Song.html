@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10030d">
+<title>For Betu — A Little Universe of Love ❤️</title>
+<style>
+:root{--pink:#ff6cae;--rose:#ffb5d5;--wine:#250817;--glass:rgba(255,220,238,.085)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;overflow-x:hidden;color:#fff2f8;text-align:center;font-family:Georgia,'Noto Serif Devanagari',serif;background:radial-gradient(ellipse at 50% -10%,#87365e 0%,#40152e 32%,#1b0718 67%,#09040d 100%);background-attachment:fixed}
+button{font:inherit;cursor:pointer}
+#sky,#particles{position:fixed;inset:0;overflow:hidden;pointer-events:none}
+#sky{z-index:0}#particles{z-index:4}
+.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;box-shadow:0 0 10px #ffd6e9;animation:twinkle 2.5s infinite alternate}
+@keyframes twinkle{to{opacity:.12;transform:scale(.4)}}
+.page{position:relative;z-index:1;width:min(790px,100%);margin:auto;padding:18px 17px 55px}
+.screen{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:34px 8px;gap:16px}
+.eyebrow,.small{font:10px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#ffd0e5}
+h1{font-size:clamp(48px,12vw,86px);line-height:1;margin:4px 0;color:#fff0f7;text-shadow:0 0 12px #ff74b5,0 0 42px #f02d91,0 0 80px #a10e66}
+h2{font-size:clamp(26px,6vw,37px);color:#ffd5e8;margin:10px 0 14px;text-shadow:0 0 18px #ff70ad55}
+p{font-size:17px;line-height:1.9;margin:12px 0;color:#ffedf5}
+.hero-bear{font-size:clamp(115px,30vw,180px);filter:drop-shadow(0 0 27px #ff76b9);animation:dance 2.2s ease-in-out infinite}
+@keyframes dance{0%,100%{transform:translateY(0) rotate(-6deg)}25%{transform:translateY(-16px) rotate(5deg)}50%{transform:translateY(-4px) rotate(-3deg)}75%{transform:translateY(-19px) rotate(6deg)}}
+.pulse{font-size:43px;filter:drop-shadow(0 0 16px #ff3c9c);animation:pulse 1.15s infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.15)}}
+.btn{border:1px solid #ffd2e7;border-radius:999px;padding:14px 25px;margin:7px 4px;color:white;background:linear-gradient(110deg,#ff4e9b,#b64be0 60%,#7546c9);box-shadow:0 0 22px #f34b9177,inset 0 1px 0 #ffffff66;transition:.25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 34px #ff7eb7}
+.btn:active{transform:scale(.96)}
+.pill{display:inline-block;padding:9px 17px;border:1px solid #ffc5df77;border-radius:99px;color:#ffe0ef;background:#ffffff0b;font:10px Arial,sans-serif;letter-spacing:2px;box-shadow:0 0 20px #ff9bc322}
+#inside{display:none;animation:appear 1s ease}
+@keyframes appear{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.marquee{overflow:hidden;white-space:nowrap;border-block:1px solid #ffb7d566;padding:15px 0;margin:17px 0 27px;color:#ffd5e9;font:12px Arial,sans-serif;letter-spacing:2px}
+.marquee span{display:inline-block;padding-left:100%;animation:scroll 22s linear infinite}
+@keyframes scroll{to{transform:translateX(-100%)}}
+.card{position:relative;overflow:hidden;margin:23px 0;padding:30px 22px;border-radius:29px;background:linear-gradient(145deg,rgba(255,255,255,.13),rgba(255,100,165,.055));border:1px solid #ffc5e155;box-shadow:0 18px 55px #0007,inset 0 1px 0 #ffffff24;backdrop-filter:blur(13px)}
+.card:before{content:"";position:absolute;inset:-2px;background:linear-gradient(120deg,transparent 20%,#ffffff12 45%,transparent 65%);transform:translateX(-120%);animation:shine 7s infinite;pointer-events:none}
+@keyframes shine{50%,100%{transform:translateX(120%)}}
+.bear{font-size:59px;display:inline-block;filter:drop-shadow(0 0 13px #ff8cbd);animation:bob 2.1s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px) rotate(5deg)}}
+.typebox{min-height:112px;font-size:18px;line-height:2;color:#ffe7f2}
+.cursor{display:inline-block;width:2px;height:1.1em;background:#ffacd0;margin-left:3px;vertical-align:middle;animation:blink .7s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.hidden{display:none;margin-top:19px;font-size:17px;line-height:2;color:#ffe5f1;white-space:pre-line;animation:appear .8s ease}
+.signature{color:#ffc7e1;font-size:20px;line-height:1.9}
+.music{position:fixed;right:14px;bottom:15px;z-index:8;display:flex;align-items:center;gap:9px;padding:10px 14px;border-radius:99px;border:1px solid #ffd0e477;background:#270b20dd;color:white;box-shadow:0 0 25px #ff4c9c55;backdrop-filter:blur(12px);font:12px Arial,sans-serif}
+.music b{font-size:17px}
+.float{position:fixed;bottom:-55px;z-index:5;pointer-events:none;animation:rise linear forwards;filter:drop-shadow(0 0 8px #ff9ac8)}
+@keyframes rise{to{transform:translateY(-115vh) rotate(360deg);opacity:0}}
+footer{padding:32px 0;color:#ffd3e8;line-height:2}
+@media(max-width:480px){.card{padding:25px 17px}.music{right:9px;bottom:9px;padding:9px 12px}p{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="sky"></div><div id="particles"></div>
+<div id="youtubePlayer" style="display:none;position:fixed;right:12px;bottom:65px;z-index:8;width:min(340px,calc(100vw - 24px));aspect-ratio:16/9;border:1px solid #ffd0e477;border-radius:16px;overflow:hidden;box-shadow:0 0 25px #ff4c9c66;background:#10030d"><iframe id="ytFrame" title="Betu's song" width="100%" height="100%" src="" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="border:0"></iframe></div>
+<button class="music" id="musicBtn" onclick="playSong()" aria-label="Play YouTube song"><b id="musicIcon">♫</b><span id="musicLabel">Play Music ❤️</span></button>
+<main class="page">
+<section id="cover" class="screen">
+ <div class="eyebrow">A little universe made just for you</div>
+ <div class="hero-bear">🧸</div><div class="pulse">💗</div>
+ <h1>Betu...</h1>
+ <p>Ek baat hai jo dil se kehni hai.<br>Sirf tumhare liye. 🌷</p>
+ <button class="btn" onclick="openSurprise()">✨ Open Your Surprise ✨</button>
+ <div class="pill">♡ A LITTLE WORLD FULL OF LOVE ♡</div>
+ <div style="font-size:32px;animation:bob 1.7s infinite">🌹 💕 🦋 🌹</div>
+ <div class="small">PLEASE TAP TO BEGIN</div>
+</section>
+<div id="inside">
+ <div class="marquee"><span>BETU ❤️ · I'M SORRY 🌷 · YOU ARE SPECIAL 💗 · A LITTLE SURPRISE FOR YOU 🧸 · BETU ❤️ · FROM THE HEART 💌 ·</span></div>
+ <section class="card"><div class="bear">🧸</div><div class="pill">JUST FOR YOU</div><h2>My Dear Betu ❤️</h2><div class="typebox" id="intro"></div><div style="font-size:25px">💗 ✨ 🌸 ✨ 💗</div></section>
+ <section class="card"><div class="bear">💌</div><h2>Ek Letter Tumhare Naam</h2><p>Is chhote se letter ko kholo...</p><button class="btn" onclick="showLetter()">Open My Heart 💌</button><div class="hidden" id="letter"></div></section>
+ <section class="card"><div class="bear">🌹🧸🌹</div><h2>Ek Chhota Sa Promise</h2><p>Main tumhari baat ko dhyaan se sununga, tumhari feelings ki kadar karunga, aur apni galti ko sirf words se nahi, apne behaviour se bhi sudharne ki koshish karunga.</p><div class="signature">Because you truly matter, Betu. 💗</div><div style="font-size:27px;margin-top:15px">🦋 💞 🌷 💞 🦋</div></section>
+ <section class="card"><div class="bear">🎁</div><h2>One Last Little Surprise</h2><p>Button dabao aur apna special message dekho.</p><button class="btn" onclick="showFinal()">Unlock Your Surprise ✨</button><div class="hidden" id="final">🌸 BETU 🌸<br><br>Tumhari smile bahut special hai.<br>Tumhari khushi important hai.<br>Aur tum mere liye ek bahut pyari insaan ho. ❤️<br><br><span class="signature">I'm truly sorry. ❤️</span></div></section>
+ <section class="card"><div class="pulse">❤️</div><h2>Can We Talk?</h2><p>Main dil se sorry kehna chahta hoon. Agar tum chaho, toh main tumhari baat sunne ke liye yahin hoon.</p><button class="btn" onclick="reply()">Let's Talk 💗</button><div class="hidden" id="reply"></div></section>
+ <footer><div class="bear">🧸</div><h2>For Betu, With Care 🌷</h2><p class="signature">A sincere sorry, from the heart. ❤️</p><div class="small">MADE JUST FOR BETU</div><div style="font-size:25px;margin-top:12px">💕 🌹 💗 🌹 💕</div></footer>
+</div>
+</main>
+<script>
+function typeText(el,text,speed=28){
+ el.textContent='';let i=0;const cursor=document.createElement('span');cursor.className='cursor';el.appendChild(cursor);
+ const timer=setInterval(()=>{cursor.insertAdjacentText('beforebegin',text.charAt(i++));if(i>=text.length){clearInterval(timer);cursor.remove()}},speed);
+}
+function openSurprise(){
+ document.getElementById('cover').style.display='none';document.getElementById('inside').style.display='block';
+ window.scrollTo({top:0,behavior:'smooth'});
+ typeText(document.getElementById('intro'),"Agar meri kisi baat ya harkat se tumhara dil dukha hai, toh mujhe sach mein bahut afsos hai. Main tumhe hurt nahi karna chahta tha. Tumhari feelings mere liye important hain, aur main chahta hoon ki tum hamesha khush raho. ❤️",27);
+}
+function showLetter(){
+ const el=document.getElementById('letter');if(el.dataset.open)return;el.dataset.open='1';el.style.display='block';
+ typeText(el,"Dear Betu,\n\nKabhi kabhi mujhse galti ho jaati hai, lekin mera irada tumhe udaas karna kabhi nahi tha. Agar meri kisi baat se tumhe bura laga, toh main dil se sorry kehta hoon.\n\nTumhari jagah meri zindagi mein bahut special hai. Main tumhari baat samajhna chahta hoon, tumhe respect dena chahta hoon, aur apni galti ko sudharna chahta hoon.\n\nBas itna kehna tha: tum mere liye bahut important ho, Betu. ❤️🌷",20);
+}
+function showFinal(){document.getElementById('final').style.display='block'}
+function reply(){const el=document.getElementById('reply');el.textContent='Thank you, Betu. Main tumhari baat dhyaan se sununga. ❤️';el.style.display='block'}
+function playSong(){
+ const panel=document.getElementById('youtubePlayer');
+ const frame=document.getElementById('ytFrame');
+ panel.style.display='block';
+ if(!frame.src){frame.src='https://www.youtube-nocookie.com/embed/GVizJ_jpUnw?autoplay=1&rel=0&playsinline=1';}
+ document.getElementById('musicLabel').textContent='Song Player Open';
+ document.getElementById('musicIcon').textContent='🎵';
+}
+for(let i=0;i<75;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*3+'s';document.getElementById('sky').appendChild(s)}
+function floatOne(){const e=document.createElement('div');e.className='float';e.textContent=['💗','💕','❤️','🌹','✨','🧸','🌸','🦋','💞'][Math.floor(Math.random()*9)];e.style.left=Math.random()*100+'vw';e.style.fontSize=(19+Math.random()*25)+'px';e.style.animationDuration=(6+Math.random()*6)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),12500)}
+setInterval(floatOne,380);
+</script>
+</body>
+</html>
