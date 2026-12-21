@@ -1,1 +1,135 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neon Love ❤️</title>
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  background:#050008;
+  color:white;
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+  font-family:Arial,sans-serif;
+}
+
+.container {
+  text-align:center;
+  width:100%;
+}
+
+h1 {
+  color:#ff1744;
+  font-size:28px;
+  text-shadow:0 0 10px red,0 0 30px red;
+  animation:glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow:0 0 10px red; }
+  to { text-shadow:0 0 30px #ff0055,0 0 60px red; }
+}
+
+#heart {
+  width: min(95vw, 430px);
+  height:min(95vw, 430px);
+  display:block;
+  margin:auto;
+}
+
+.message {
+  color:#ff8aa5;
+  font-size:17px;
+  letter-spacing:2px;
+  text-shadow:0 0 12px red;
+  margin-top:5px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>❤️ LOVE IS EVERYWHERE ❤️</h1>
+  <canvas id="heart"></canvas>
+  <div class="message">I LOVE YOU SO MUCH ❤️</div>
+</div>
+
+<script>
+const canvas=document.getElementById("heart");
+const ctx=canvas.getContext("2d");
+
+let size=430;
+canvas.width=size;
+canvas.height=size;
+
+const words=[
+"I LOVE YOU","TE AMO","JE T'AIME",
+"TI AMO","愛してる","我愛你",
+"사랑해","SENI SEVIYORUM",
+"EU TE AMO","ICH LIEBE DICH",
+"LOVE YOU","FOREVER"
+];
+
+function heart(t) {
+ return {
+  x:16*Math.pow(Math.sin(t),3),
+  y:-(13*Math.cos(t)-5*Math.cos(2*t)
+  -2*Math.cos(3*t)-Math.cos(4*t))
+ };
+}
+
+let particles=[];
+
+for(let i=0;i<150;i++){
+ let t=Math.random()*Math.PI*2;
+ particles.push({
+  t:t,
+  speed:(Math.random()-.5)*.008,
+  word:words[Math.floor(Math.random()*words.length)],
+  size:Math.random()*5+7
+ });
+}
+
+function animate(time){
+ ctx.clearRect(0,0,size,size);
+
+ let pulse=1+Math.sin(time*.002)*.04;
+
+ ctx.save();
+ ctx.translate(size/2,size/2);
+ ctx.scale(11*pulse,11*pulse);
+
+ particles.forEach(p=>{
+  p.t+=p.speed;
+  let pos=heart(p.t);
+
+  ctx.font=`bold ${p.size/11}px Arial`;
+  ctx.textAlign="center";
+  ctx.textBaseline="middle";
+  ctx.fillStyle="#ff547c";
+  ctx.shadowColor="#ff003c";
+  ctx.shadowBlur=12;
+
+  ctx.fillText(p.word,pos.x,pos.y);
+ });
+
+ ctx.restore();
+
+ requestAnimationFrame(animate);
+}
+
+requestAnimationFrame(animate);
+</script>
+
+</body>
+</html>
+
