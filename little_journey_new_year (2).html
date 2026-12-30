@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Little Journey Together ✦</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap');
+:root{--night:#0c0718;--pink:#f18bb8;--gold:#ffd2a0;--lav:#9e75bf;--cream:#fff0e9}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:var(--night);color:#f9e8ef;font-family:'DM Sans',sans-serif}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(ellipse at 50% 40%,#241337 0,#100a20 55%,#090613 100%);z-index:0}
+#sky{position:fixed;inset:0;z-index:1;pointer-events:none}
+.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff4e8;animation:twinkle 2.8s infinite alternate}
+@keyframes twinkle{to{opacity:.18;transform:scale(.5)}}
+.scene{position:absolute;inset:0;z-index:2;display:none;align-items:center;justify-content:center;text-align:center;padding:22px;opacity:0;transition:opacity .9s}
+.scene.active{display:flex;opacity:1}.wrap{width:min(92vw,620px);position:relative}
+.script{font-family:'Dancing Script',cursive}.gold{color:var(--gold)}h1{font:700 clamp(43px,9vw,76px) 'Dancing Script';line-height:1.02;color:var(--gold);margin:12px 0;text-shadow:0 0 26px #f9b98755}
+h2{font:600 clamp(32px,7vw,48px) 'Dancing Script';color:#ffd2a0;margin:10px 0}
+p{font-size:13px;line-height:1.8;color:#b9aabe}.tiny{font-size:11px;letter-spacing:.2px}.pill{display:inline-block;border:1px solid #b98d9d66;border-radius:30px;padding:7px 16px;font-size:10px;letter-spacing:1px;color:#efd0df;background:#ffffff08}
+button{cursor:pointer;border:1px solid #b996a6;background:linear-gradient(135deg,#49354f,#2b203a);color:#fff0eb;padding:12px 23px;border-radius:30px;font:500 12px 'DM Sans';box-shadow:0 8px 25px #0006;transition:.25s}
+button:hover{transform:translateY(-3px);box-shadow:0 0 24px #eea6c655}
+.rule{height:1px;width:105px;margin:20px auto;background:linear-gradient(90deg,transparent,#e9a7bd,transparent);position:relative}.rule:after{content:'♥';position:absolute;left:50%;top:-10px;transform:translateX(-50%);background:#100a20;padding:0 9px;color:#e9a7bd}
+.phone{width:min(82vw,290px);height:min(70vh,520px);min-height:400px;margin:auto;border:7px solid #21112d;border-radius:29px;background:radial-gradient(circle at 30% 20%,#70205f,#3a104e 50%,#160b25);box-shadow:0 0 0 1px #714b80,0 25px 65px #000a;display:flex;flex-direction:column;justify-content:flex-end;padding:15px;position:relative;overflow:hidden}
+.phone:before{content:'♥';position:absolute;font-size:190px;left:-25px;top:10px;color:#ee3ca8;opacity:.13;transform:rotate(-20deg)}
+.phone:after{content:'♥';position:absolute;font-size:90px;right:10px;top:95px;color:#f45eb6;opacity:.12}
+.status{position:absolute;top:15px;left:20px;right:20px;display:flex;justify-content:space-between;font-size:9px;color:#f7d7eb}
+.msg{z-index:1;align-self:flex-end;background:#f51c83;color:white;border-radius:16px 16px 3px 16px;padding:11px 12px;font-size:11px;max-width:90%;text-align:left;margin-bottom:12px;box-shadow:0 5px 18px #210b26}
+.qr-card{z-index:1;align-self:flex-end;width:165px;border-radius:15px;background:#fff4f8;color:#66315f;padding:11px 10px 8px;margin-bottom:12px;box-shadow:0 7px 18px #1b082b}
+.qr-art{width:103px;height:103px;margin:8px auto;background-color:#fff;background-image:repeating-conic-gradient(#53235d 0 25%,#fff 0 50%);background-size:12px 12px;border:7px solid white;outline:1px solid #d8b8d0;position:relative}
+.qr-art:before,.qr-art:after{content:'';position:absolute;width:23px;height:23px;border:6px solid #53235d;background:#fff;top:0;left:0}
+.qr-art:after{left:auto;right:0}.qr-art i{position:absolute;bottom:0;left:0;width:22px;height:22px;border:6px solid #53235d;background:#fff}
+.qr-card strong{font:600 21px 'Dancing Script';color:#783d78}
+.inputbar{z-index:1;background:#4a254a;border-radius:20px;padding:9px;text-align:left;color:#d7b7ce;font-size:10px}
+.road-wrap{position:relative;height:min(70vh,610px);min-height:420px;width:min(94vw,520px);margin:0 auto}
+.road-svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.road-glow{fill:none;stroke:#d99bdd;stroke-width:112;stroke-linecap:round;opacity:.12;filter:blur(9px)}
+.road-base{fill:none;stroke:#8e68a8;stroke-width:90;stroke-linecap:round}
+.road-edge{fill:none;stroke:#e7c4dc;stroke-width:2;stroke-dasharray:2 0;opacity:.8}
+.road-dash{fill:none;stroke:#f8d8e9;stroke-width:2;stroke-dasharray:12 13;opacity:.8}
+.sign{position:absolute;padding:5px 18px;border:1.5px solid #f4d4bc;border-radius:15px;background:#160d25;color:#ffe0c1;font:italic 15px 'Dancing Script';box-shadow:0 0 15px #e6b5d633}
+.sign.y27{top:4%;left:50%;transform:translateX(-50%)}.sign.y26{bottom:12%;left:5%}
+.gate{position:absolute;top:8%;left:50%;transform:translateX(-50%);width:65px;height:82px;border:3px solid #f6d7bd;border-bottom:0;border-radius:40px 40px 0 0;box-shadow:0 0 28px #f6cda5}
+.walkers{position:absolute;left:50%;top:54%;transform:translate(-50%,-50%);display:flex;gap:7px;animation:walk 1.2s ease-in-out infinite alternate}
+.walker{font-size:28px;filter:drop-shadow(0 0 8px #e9a3d6)}.walker span{display:block;font:9px 'DM Sans';color:#fff}
+@keyframes walk{to{margin-top:-9px}}
+.memory-frame{width:min(70vw,280px);height:min(43vh,350px);min-height:230px;background:#fff1e7;padding:9px;border-radius:8px;margin:22px auto 14px;box-shadow:0 18px 48px #0009;transform:rotate(-1.5deg)}
+.memory-frame img{width:100%;height:100%;object-fit:cover;background:#34243d}
+.mem-controls{display:flex;align-items:center;justify-content:center;gap:20px}.arrow{width:33px;height:33px;padding:0;border-radius:50%;font-size:18px}
+.dots{display:flex;gap:8px;align-items:center}.dot{width:6px;height:6px;border-radius:9px;background:#6f5b79}.dot.on{width:20px;background:#f3c18e}
+.envelope{width:min(76vw,330px);height:205px;margin:28px auto 20px;position:relative;cursor:pointer;filter:drop-shadow(0 14px 28px #0009)}
+.env{position:absolute;inset:0;background:#3d285c;border:1px solid #b28acb;border-radius:9px;overflow:hidden}
+.env:before{content:'';position:absolute;inset:0;background:#543875;clip-path:polygon(0 0,50% 58%,100% 0)}
+.env:after{content:'';position:absolute;inset:0;background:#302046;clip-path:polygon(0 100%,50% 46%,100% 100%)}
+.seal{position:absolute;z-index:3;top:50%;left:50%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#ee79a8;border:2px solid #ffd9c2;color:white;font-size:22px;box-shadow:0 0 22px #ff90bb}
+.letter{display:none;text-align:left;background:var(--cream);color:#6b4a61;border-radius:17px;padding:22px 23px;margin:8px auto 18px;max-width:440px;box-shadow:0 14px 40px #0008;animation:up .8s;line-height:1.65;font-size:12px}
+.letter.show{display:block}.letter h3{font:700 25px 'Dancing Script';color:#a6537b;margin:0 0 12px}.letter p{color:#76596d;font-size:12px;line-height:1.7}
+@keyframes up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+#fireworks{position:fixed;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
+.finalnote{position:absolute;bottom:8%;left:10px;right:10px;font:600 24px 'Dancing Script';color:#f6c8df;text-shadow:0 0 18px #f69ac8}
+@media(max-height:700px){.phone{height:410px;min-height:0}.road-wrap{height:85vh}.memory-frame{height:34vh;min-height:190px}.letter{padding:14px;font-size:11px}}
+</style></head>
+<body><div id="sky"></div><canvas id="fireworks"></canvas>
+<section class="scene active" id="sc0"><div class="wrap"><div class="phone"><div class="status"><span>●●●</span><span>8:48 PM　◖</span></div><div class="msg">I made a little New Year surprise for you 🥺💗</div><div class="qr-card"><div class="tiny">A little surprise</div><div class="qr-art"><i></i></div><strong>Scan Me ♡</strong></div><div class="inputbar">Message...　　◉　♧　⊕</div></div><p class="tiny">A tiny surprise, made with love.</p><button onclick="go(1)">Open your surprise →</button></div></section>
+<section class="scene" id="sc1"><div class="wrap"><div class="script gold" style="font-size:26px">A little journey together...</div><div class="road-wrap"><svg class="road-svg" viewBox="0 0 520 610" preserveAspectRatio="none"><path class="road-glow" d="M260 95 C260 185 110 210 180 320 S385 430 260 610"/><path class="road-base" d="M260 95 C260 185 110 210 180 320 S385 430 260 610"/><path class="road-edge" d="M260 95 C260 185 110 210 180 320 S385 430 260 610"/><path class="road-dash" d="M260 95 C260 185 110 210 180 320 S385 430 260 610"/></svg><div class="gate"></div><div class="sign y27">2027</div><div class="sign y26">2026</div><div class="walkers"><div class="walker">🧑🏻‍🦱<span>Me</span></div><div class="walker">👩🏻‍🦰<span>You</span></div></div></div><button onclick="go(2)">Continue →</button></div></section>
+<section class="scene" id="sc2"><div class="wrap"><span class="pill">✧ WELCOME 2027</span><h1>Happy New Year</h1><h1 style="font-size:clamp(54px,11vw,88px)">2027</h1><h2 style="color:#f0a6c4">My Cutie</h2><div class="rule"></div><p>Thank you for making 2026 so soft, bright, and<br>unforgettable. Here's to every laugh waiting for us in<br>2027.</p><button onclick="go(3)">Continue →</button></div></section>
+<section class="scene" id="sc3"><div class="wrap"><h2>Cute Memories</h2><p class="tiny">A few moments I never want to forget ♡</p><div class="memory-frame"><img id="photo" src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?w=800" alt="Memory"></div><div class="mem-controls"><button class="arrow" onclick="move(-1)">‹</button><div class="dots" id="dots"><i class="dot on"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i></div><button class="arrow" onclick="move(1)">›</button></div><p id="caption" class="tiny">Every little moment means a lot.</p><button onclick="go(4)">A Letter for You →</button></div></section>
+<section class="scene" id="sc4"><div class="wrap"><h2>A Letter for You</h2><p class="tiny">Every word comes straight from my heart ♡</p><div class="envelope" id="envelope" onclick="openLetter()"><div class="env"></div><div class="seal">♥</div></div><article class="letter" id="letter"><h3>My Dearest Cutie,</h3><p>You somehow make even the quietest days feel soft, warm, and magical.</p><p>Every smile we share is my favourite memory, and stepping into 2027 holding your hand is the best gift I could ever ask for.</p><p>Thank you for being my safe place, my favourite laugh, and my sweetest dream come true.</p><hr style="border:0;border-top:1px solid #e8c7d2;margin:13px 0"><p style="text-align:right;font:600 21px 'Dancing Script';color:#a6537b">Always yours</p><span style="color:#db7a9c">♥</span></article><button id="last" style="display:none" onclick="go(5)">One Last Surprise ✦</button></div></section>
+<section class="scene" id="sc5"><div class="wrap"><div class="finalnote">A heart full of wishes for us ✧</div></div></section>
+<script>
+const sky=document.getElementById('sky');for(let i=0;i<100;i++){let s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*3+'s';s.style.opacity=.25+Math.random()*.7;sky.appendChild(s)}
+let scene=0;function go(n){document.getElementById('sc'+scene).classList.remove('active');scene=n;document.getElementById('sc'+n).classList.add('active');if(n===2)startNewYear();if(n===5)startHeart()}
+const pics=['https://images.unsplash.com/photo-1511988617509-a57c8a288659?w=800','https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=800','https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=800','https://images.unsplash.com/photo-1511895426328-dc8714191300?w=800'];
+const words=['Every little moment means a lot.','The happiest memories are made together.','A thousand little reasons to smile.','And many more memories still to come.'];let ix=0;
+function move(d){ix=(ix+d+4)%4;document.getElementById('photo').src=pics[ix];document.getElementById('caption').textContent=words[ix];document.querySelectorAll('.dot').forEach((e,i)=>e.classList.toggle('on',i===ix))}
+function openLetter(){document.getElementById('envelope').style.display='none';document.getElementById('letter').classList.add('show');document.getElementById('last').style.display='inline-block'}
+const cv=document.getElementById('fireworks'),c=cv.getContext('2d');let parts=[],raf=false;
+function size(){cv.width=innerWidth*devicePixelRatio;cv.height=innerHeight*devicePixelRatio;c.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0)}addEventListener('resize',size);size();
+function burst(x,y,heart=false){for(let i=0;i<(heart?220:85);i++){let a=Math.random()*Math.PI*2,sp=1+Math.random()*(heart?2.6:4);parts.push({x,y,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp,life:75+Math.random()*40,heart})}}
+function startNewYear(){for(let i=0;i<5;i++)setTimeout(()=>burst(innerWidth*(.2+Math.random()*.6),innerHeight*(.15+Math.random()*.35)),i*450)}
+function startHeart(){if(raf)return;raf=true;let pts=[];for(let t=0;t<Math.PI*2;t+=.055){let x=16*Math.pow(Math.sin(t),3),y=13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t);pts.push({x,y})}let k=0;function loop(){c.clearRect(0,0,innerWidth,innerHeight);if(k<pts.length){for(let j=0;j<5&&k<pts.length;j++,k++){let q=pts[k],x=innerWidth/2+q.x*11,y=innerHeight*.43-q.y*11;burst(x,y,true)}}parts=parts.filter(p=>p.life>0);for(let p of parts){p.x+=p.vx;p.y+=p.vy;p.vx*=.985;p.vy*=.985;p.life--;c.globalAlpha=Math.min(1,p.life/35);c.fillStyle=p.heart?'#ffd7e8':(Math.random()>.5?'#ffe0b9':'#f4b7d7');c.beginPath();c.arc(p.x,p.y,1.15,0,6.28);c.fill()}c.globalAlpha=1;if(scene===5||parts.length)requestAnimationFrame(loop);else raf=false}loop()}
+</script></body></html>
